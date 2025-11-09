@@ -1,0 +1,22 @@
+{
+  "name": "obsidian-export",
+  "version": "1.0.0",
+  "description": "Export selected files from Obsidian as one concatenated text file.",
+  "license": "MIT",
+  "author": "Your Name",
+  "type": "commonjs",
+  "main": "dist/main.js",
+  "scripts": {
+    "clean": "rimraf dist",
+    "build": "npm run clean && tsc && node -e \"const fs=require('fs');fs.mkdirSync('dist',{recursive:true});fs.copyFileSync('manifest.json','dist/manifest.json');try{fs.copyFileSync('styles.css','dist/styles.css')}catch(e){}\"",
+    "dev": "tsc --watch --outDir dist"
+  },
+  "dependencies": {
+    "obsidian": "^1.10.2-1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.25",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.6.3"
+  }
+}

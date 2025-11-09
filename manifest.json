@@ -1,0 +1,9 @@
+{
+    "id": "obsidian-export",
+    "name": "Export Selected Files",
+    "version": "1.0.0",
+    "minAppVersion": "1.6.0",
+    "author": "Your Name",
+    "description": "Adds an option to export multiple selected files as one concatenated text file.",
+    "isDesktopOnly": true
+}
